@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://collegidivinaprovidencia.vilanovailageltru.info/sitemap.xml
