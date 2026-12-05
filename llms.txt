@@ -1,10 +1,10 @@
 # Col·legi Divina Providència
 
-> Centre educatiu a Carrer de la Providència, 16, Vilanova i la Geltrú. Col·legi Divina Providència, amb atenció directa i telèfon de contacte.
+> Centre educatiu a Carrer de la Providència, 16, , Vilanova i la Geltrú. Col·legi Divina Providència, amb atenció directa i telèfon de contacte.
 
 Centre educatiu · Vilanova i la Geltrú.
 
-Col·legi Divina Providència és centre educatiu a Carrer de la Providència, 16, a Vilanova i la Geltrú.
+Col·legi Divina Providència és centre educatiu a Carrer de la Providència, 16, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -46,11 +46,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://collegidivinaprovidencia.vilanovailageltru.info/) — default
-- [Español](https://collegidivinaprovidencia.vilanovailageltru.info/es/)
-- [English](https://collegidivinaprovidencia.vilanovailageltru.info/en/)
+- [Català](https://collegi-divina-providencia.vilanovailageltru.info/) — default
+- [Español](https://collegi-divina-providencia.vilanovailageltru.info/es/)
+- [English](https://collegi-divina-providencia.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://collegidivinaprovidencia.vilanovailageltru.info
-- Sitemap: https://collegidivinaprovidencia.vilanovailageltru.info/sitemap.xml
+- Home: https://collegi-divina-providencia.vilanovailageltru.info
+- Sitemap: https://collegi-divina-providencia.vilanovailageltru.info/sitemap.xml
